@@ -606,7 +606,7 @@ struct PresetDataService {
             RawIngredient(menuName: "プルコギ", name: "牛薄切り肉", quantity: 300, unit: "g", category: .meatAndFish, source: "うたまる親子 p.51"),
             RawIngredient(menuName: "プルコギ", name: "玉ねぎ", quantity: 0.5, unit: "個", category: .produce, source: "うたまる親子 p.51"),
             RawIngredient(menuName: "プルコギ", name: "にんじん", quantity: 0.5, unit: "本", category: .produce, source: "うたまる親子 p.51"),
-            RawIngredient(menuName: "プルコギ", name: "ニラ", quantity: 0.5, unit: "束", category: .produce, source: "うたまる親子 p.51"),
+            RawIngredient(menuName: "プルコギ", name: "ニラ", quantity: 1, unit: "束", category: .produce, source: "うたまる親子 p.51"),
             RawIngredient(menuName: "ローストビーフ", name: "牛もも肉（塊）", quantity: 300, unit: "g", category: .meatAndFish, source: "https://cookpad.com/jp/recipes/18575949"),
             RawIngredient(menuName: "ステーキ", name: "牛ステーキ肉", quantity: 300, unit: "g", category: .meatAndFish, source: "https://delishkitchen.tv/recipes/201097815550592081"),
             RawIngredient(menuName: "メンチカツ", name: "合いびき肉", quantity: 250, unit: "g", category: .meatAndFish, source: "ハツ江おばあちゃん p.101"),
@@ -778,7 +778,7 @@ struct PresetDataService {
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "オムライス", lunchSide: nil, lunchSoup: nil, dinnerMain: "スコップコロッケ", dinnerSide: "なす味噌炒め", dinnerSoup: nil),
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ささみユッケ丼", lunchSide: nil, lunchSoup: "コーンポタージュ", dinnerMain: "豚の角煮", dinnerSide: "にんじんしりしり", dinnerSoup: nil),
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ツナトマトパスタ", lunchSide: "外食・テイクアウト", lunchSoup: nil, dinnerMain: "和風あんかけ豆腐ハンバーグ", dinnerSide: "かぼちゃの煮物", dinnerSoup: nil),
-                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "お好み焼き", lunchSide: nil, lunchSoup: "にんじんのポタージュ", dinnerMain: "豚生姜焼き", dinnerSide: "トマトのマリネサラダ", dinnerSoup: nil)
+                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "お好み焼き", lunchSide: nil, lunchSoup: "にんじんのポタージュ", dinnerMain: "豚生姜焼き", dinnerSide: "ほうれん草とにんじんのナムル", dinnerSoup: nil)
             ]),
             ("Pattern C", [
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ガパオライス", lunchSide: nil, lunchSoup: nil, dinnerMain: "のり塩チキン", dinnerSide: "エビサラダ", dinnerSoup: nil),
@@ -790,7 +790,7 @@ struct PresetDataService {
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ビビンバ", lunchSide: nil, lunchSoup: nil, dinnerMain: "肉じゃが", dinnerSide: "豆苗とツナの和風炒め", dinnerSoup: nil),
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "よだれどり", lunchSide: nil, lunchSoup: "トマトと卵のスープ", dinnerMain: "豆腐入り月見つくね", dinnerSide: "焼きびたし", dinnerSoup: nil),
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "マカロニグラタン", lunchSide: nil, lunchSoup: nil, dinnerMain: "たらのムニエル", dinnerSide: "レタスオイスター炒め", dinnerSoup: nil),
-                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ポトフ", lunchSide: nil, lunchSoup: "コーンポタージュ", dinnerMain: "ローストビーフ", dinnerSide: "ほうれん草とにんじんのナムル", dinnerSoup: nil)
+                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ポトフ", lunchSide: nil, lunchSoup: "コーンポタージュ", dinnerMain: "ローストビーフ", dinnerSide: "トマトのマリネサラダ", dinnerSoup: nil)
             ])
         ]
 
