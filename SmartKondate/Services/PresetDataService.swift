@@ -502,6 +502,9 @@ struct PresetDataService {
             StockItem(name: "鶏ガラスープ", category: .seasoning),
             StockItem(name: "焼肉のタレ", category: .seasoning),
             StockItem(name: "オイスターソース", category: .seasoning),
+            StockItem(name: "ナンプラー", category: .seasoning),
+            StockItem(name: "花椒", category: .seasoning),
+
 
             // Household
             StockItem(name: "ラップ（大）", category: .household),
@@ -776,9 +779,9 @@ struct PresetDataService {
             ]),
             ("Pattern B", [
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "オムライス", lunchSide: nil, lunchSoup: nil, dinnerMain: "スコップコロッケ", dinnerSide: "なす味噌炒め", dinnerSoup: nil),
-                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ささみユッケ丼", lunchSide: nil, lunchSoup: "コーンポタージュ", dinnerMain: "豚の角煮", dinnerSide: "にんじんしりしり", dinnerSoup: nil),
+                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "お好み焼き", lunchSide: nil, lunchSoup: "コーンポタージュ", dinnerMain: "豚の角煮", dinnerSide: "にんじんしりしり", dinnerSoup: nil),
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ツナトマトパスタ", lunchSide: "外食・テイクアウト", lunchSoup: nil, dinnerMain: "和風あんかけ豆腐ハンバーグ", dinnerSide: "かぼちゃの煮物", dinnerSoup: nil),
-                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "お好み焼き", lunchSide: nil, lunchSoup: "にんじんのポタージュ", dinnerMain: "豚生姜焼き", dinnerSide: "ほうれん草とにんじんのナムル", dinnerSoup: nil)
+                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ささみユッケ丼", lunchSide: nil, lunchSoup: "にんじんのポタージュ", dinnerMain: "豚生姜焼き", dinnerSide: "ほうれん草とにんじんのナムル", dinnerSoup: nil)
             ]),
             ("Pattern C", [
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ガパオライス", lunchSide: nil, lunchSoup: nil, dinnerMain: "のり塩チキン", dinnerSide: "エビサラダ", dinnerSoup: nil),
