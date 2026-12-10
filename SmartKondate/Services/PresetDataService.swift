@@ -504,6 +504,9 @@ struct PresetDataService {
             StockItem(name: "オイスターソース", category: .seasoning),
             StockItem(name: "ナンプラー", category: .seasoning),
             StockItem(name: "花椒", category: .seasoning),
+            StockItem(name: "いりごま（白）", category: .seasoning),
+            StockItem(name: "いりごま（黒）", category: .seasoning),
+
 
 
             // Household
@@ -580,7 +583,7 @@ struct PresetDataService {
             RawIngredient(menuName: "簡単トマト煮込みハンバーグ", name: "しめじ", quantity: 0.5, unit: "パック", category: .produce, source: "うたまる親子 p.25"),
             RawIngredient(menuName: "簡単トマト煮込みハンバーグ", name: "トマト缶", quantity: 0.5, unit: "パック", category: .pantryAndGrain, source: "うたまる親子 p.25"),
             RawIngredient(menuName: "簡単トマト煮込みハンバーグ", name: "卵", quantity: 1, unit: "個", category: .chilledAndDairy, source: "うたまる親子 p.25"),
-            RawIngredient(menuName: "豚生姜焼き（さくなし）", name: "豚こま肉", quantity: 200, unit: "g", category: .meatAndFish, source: "The基本 p.11"),
+            RawIngredient(menuName: "豚生姜焼き", name: "豚こま肉", quantity: 250, unit: "g", category: .meatAndFish, source: "The基本 p.11"),
             RawIngredient(menuName: "野菜たっぷりカレーライス", name: "豚こま肉", quantity: 200, unit: "g", category: .meatAndFish, source: "うたまる親子 p.89"),
             RawIngredient(menuName: "野菜たっぷりカレーライス", name: "玉ねぎ", quantity: 1, unit: "個", category: .produce, source: "うたまる親子 p.89"),
             RawIngredient(menuName: "野菜たっぷりカレーライス", name: "にんじん", quantity: 1, unit: "本", category: .produce, source: "うたまる親子 p.89"),
@@ -618,7 +621,7 @@ struct PresetDataService {
             RawIngredient(menuName: "スペアリブの煮込み", name: "スペアリブ肉", quantity: 400, unit: "g", category: .meatAndFish, source: "ヘルシオ p.9"),
             RawIngredient(menuName: "スペアリブの煮込み", name: "玉ねぎ", quantity: 0.5, unit: "個", category: .produce, source: "ヘルシオ p.9"),
             RawIngredient(menuName: "豚の角煮", name: "豚肩ロース（塊）", quantity: 800, unit: "g", category: .meatAndFish, source: "ヘルシオ p.8"),
-            RawIngredient(menuName: "餃子", name: "冷凍餃子", quantity: 1, unit: "袋", category: .chilledAndDairy, source: nil),
+            RawIngredient(menuName: "餃子", name: "冷凍餃子", quantity: 2, unit: "袋", category: .chilledAndDairy, source: nil),
             RawIngredient(menuName: "焼き魚 or 刺身", name: "焼き魚 or 刺身", quantity: 2, unit: "個", category: .meatAndFish, source: nil),
             RawIngredient(menuName: "スコップコロッケ", name: "合いびき肉", quantity: 200, unit: "g", category: .meatAndFish, source: "うたまる親子 p.30"),
             RawIngredient(menuName: "スコップコロッケ", name: "じゃがいも", quantity: 4, unit: "個", category: .produce, source: "うたまる親子 p.30"),
@@ -726,8 +729,9 @@ struct PresetDataService {
             RawIngredient(menuName: "塩焼きそば", name: "キャペツ", quantity: 0.1, unit: "個", category: .produce, source: "うたまる親子 p.107"),
             RawIngredient(menuName: "塩焼きそば", name: "にんじん", quantity: 0.5, unit: "本", category: .produce, source: "うたまる親子 p.107"),
             RawIngredient(menuName: "ポトフ", name: "白菜", quantity: 0.25, unit: "個", category: .produce, source: "https://esse-online.jp/articles/-/34980"),
-            RawIngredient(menuName: "ポトフ", name: "じゃがいも", quantity: 2, unit: "個", category: .produce, source: "https://esse-online.jp/articles/-/34980"),
+            RawIngredient(menuName: "ポトフ", name: "じゃがいも", quantity: 3, unit: "個", category: .produce, source: "https://esse-online.jp/articles/-/34980"),
             RawIngredient(menuName: "ポトフ", name: "ソーセージ", quantity: 8, unit: "本", category: .chilledAndDairy, source: "https://esse-online.jp/articles/-/34980"),
+            RawIngredient(menuName: "ポトフ", name: "皮なしウイニー", quantity: 1, unit: "袋", category: .chilledAndDairy, source: "https://esse-online.jp/articles/-/34980"),
             RawIngredient(menuName: "ラザニエッテ", name: "合いびき肉", quantity: 200, unit: "g", category: .meatAndFish, source: nil),
             RawIngredient(menuName: "鮭とかぼちゃのグラタン", name: "生鮭", quantity: 2, unit: "切", category: .meatAndFish, source: "おぼん献立 p. 86"),
             RawIngredient(menuName: "鮭とかぼちゃのグラタン", name: "かぼちゃ", quantity: 0.25, unit: "個", category: .produce, source: "おぼん献立 p. 86"),
@@ -784,16 +788,16 @@ struct PresetDataService {
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ささみユッケ丼", lunchSide: nil, lunchSoup: "にんじんのポタージュ", dinnerMain: "豚生姜焼き", dinnerSide: "ほうれん草とにんじんのナムル", dinnerSoup: nil)
             ]),
             ("Pattern C", [
-                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ガパオライス", lunchSide: nil, lunchSoup: nil, dinnerMain: "のり塩チキン", dinnerSide: "エビサラダ", dinnerSoup: nil),
+                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ガパオライス", lunchSide: nil, lunchSoup: nil, dinnerMain: "餃子", dinnerSide: "エビサラダ", dinnerSoup: nil),
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "炒飯", lunchSide: nil, lunchSoup: "かぼちゃのポタージュ", dinnerMain: "大葉とチーズのミルフィーユカツ", dinnerSide: "ブロッコリーとしらすのおかか和え", dinnerSoup: nil),
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "親子丼", lunchSide: nil, lunchSoup: nil, dinnerMain: "ねぎ塩れんこんつくね", dinnerSide: "カプレーゼ", dinnerSoup: nil),
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "リゾット", lunchSide: nil, lunchSoup: "豆腐とわかめの味噌汁", dinnerMain: "鶏の唐揚げ", dinnerSide: "切り干し大根の煮物", dinnerSoup: nil)
             ]),
             ("Pattern D", [
-                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ビビンバ", lunchSide: nil, lunchSoup: nil, dinnerMain: "肉じゃが", dinnerSide: "豆苗とツナの和風炒め", dinnerSoup: nil),
+                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "オムライス", lunchSide: nil, lunchSoup: nil, dinnerMain: "肉じゃが", dinnerSide: "豆苗とツナの和風炒め", dinnerSoup: nil),
                 DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "よだれどり", lunchSide: nil, lunchSoup: "トマトと卵のスープ", dinnerMain: "豆腐入り月見つくね", dinnerSide: "焼きびたし", dinnerSoup: nil),
-                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "マカロニグラタン", lunchSide: nil, lunchSoup: nil, dinnerMain: "たらのムニエル", dinnerSide: "レタスオイスター炒め", dinnerSoup: nil),
-                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ポトフ", lunchSide: nil, lunchSoup: "コーンポタージュ", dinnerMain: "ローストビーフ", dinnerSide: "トマトのマリネサラダ", dinnerSoup: nil)
+                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ポトフ", lunchSide: nil, lunchSoup: nil, dinnerMain: "たらのムニエル", dinnerSide: "レタスオイスター炒め", dinnerSoup: nil),
+                DayData(breakfastMain: "トースト", breakfastSide: "ヨーグルト", lunchMain: "ラザニエッテ", lunchSide: nil, lunchSoup: "コーンポタージュ", dinnerMain: "ローストビーフ", dinnerSide: "トマトのマリネサラダ", dinnerSoup: nil)
             ])
         ]
 
